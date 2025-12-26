@@ -1,0 +1,8 @@
+numpy
+matplotlib
+uvicorn
+python-multipart
+pillow
+tensorflow-serving-api==2.5.0
+fastapi
+tensorflow==2.5.0
